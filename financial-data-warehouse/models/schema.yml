@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: int_event_history
+    description: Complete synthetic revision history from the ledger and processor.
+  - name: int_current_events
+    description: One active revision per source system and event ID, excluding voids.
+  - name: fct_payment_reconciliation
+    description: One comparison per business day, merchant, currency and payment.
+    columns:
+      - name: variance_minor
+        description: Signed ledger amount less signed processor amount in minor units.
+      - name: reconciliation_status
+        description: Presence checks precede amount checks, including zero-value entries.
+  - name: mart_daily_close
+    description: One daily decision for each merchant and currency with active events.
+    columns:
+      - name: absolute_variance_minor
+        description: Sum of absolute per-payment gaps, before offsetting differences.
+      - name: open_items
+        description: Number of payments requiring review.
+      - name: close_status
+        description: BALANCED only when all payment references match.

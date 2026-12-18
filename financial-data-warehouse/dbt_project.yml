@@ -1,0 +1,21 @@
+name: payment_close
+version: 1.0.0
+config-version: 2
+profile: payment_close
+models:
+  payment_close:
+    +materialized: view
+    mart_daily_close:
+      +materialized: table
+seeds:
+  payment_close:
+    +quote_columns: false
+    +column_types:
+      event_id: varchar
+      revision: number(38,0)
+      business_day: date
+      merchant_id: varchar
+      payment_id: varchar
+      currency: varchar
+      amount_minor: number(38,0)
+      event_state: varchar
