@@ -1,6 +1,14 @@
-# Data engineering and analytics projects
+# Financial data engineering
 
-Three investigations into financial data. Each starts with a specific question, includes synthetic records and runs locally. The easiest place to start is the credit replay. It needs only Python and SQLite.
+[![Credit replay tests](https://github.com/vinygontijo/projetos_datascience/actions/workflows/credit-replay.yml/badge.svg?branch=main)](https://github.com/vinygontijo/projetos_datascience/actions/workflows/credit-replay.yml)
+
+[Credit limits](./credit-replay) · [Payment risk](./payment-fraud-streaming) · [Reconciliation](./financial-data-warehouse)
+
+Three ways financial data can mislead a reviewer, from a late correction to two errors that cancel each other out. All three cases use synthetic records. To run the first one from the repository root, use Python 3.10+.
+
+```sh
+python credit-replay/replay.py
+```
 
 ## [Credit limit history across SQL Server and MongoDB](./credit-replay)
 

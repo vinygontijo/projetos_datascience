@@ -1,5 +1,9 @@
 # Replaying a credit limit correction
 
+[![Credit replay tests](https://github.com/vinygontijo/projetos_datascience/actions/workflows/credit-replay.yml/badge.svg?branch=main)](https://github.com/vinygontijo/projetos_datascience/actions/workflows/credit-replay.yml)
+
+[Audit query](audit.sql) · [SQL Server and MongoDB capture](sources/README.md) · [Independent replay test](test_oracle.py)
+
 A reviewer opens yesterday’s close and sees a BRL 780 authorization within its limit. Today the same authorization shows up as BRL 80 over. Which report should they trust?
 
 Both reports are reproducible. The authorization stayed the same. A limit revision arrived after the close, effective an hour **before** the purchase. This small, synthetic case brings together SQL Server change data capture (CDC) and MongoDB change stream events to explain the difference.
@@ -55,7 +59,7 @@ The surviving limits form half-open intervals `[effective_at, next_effective_at)
 
 - [Ingestion](store.py) writes the batch receipt and its records in one transaction. Identical source retries are skipped. Reusing a source identity with a different payload rolls back the whole batch.
 - A repeated batch name must contain the same ordered records. JSON object key order and whitespace can vary. A retry in a different order needs a new batch name.
-- [Source capture](sources/README.md) includes optional T-SQL and mongosh exporters. The local tests exercise the MongoDB serializer with a stand-in cursor. Run `node --test sources/test_limits.js` with Node 20+ to exercise it. The live exporters still need integration testing against real database instances.
+- [Source capture](sources/README.md) includes optional T-SQL and mongosh exporters. Run `node --test sources/test_limits.js` with Node 20+ to check the MongoDB serializer against a simulated cursor. The live exporters still need integration testing against real database instances.
 - [Acceptance tests](test_replay.py) cover failed writes, corrections, boundary times, precision and reopening a persisted store. [A second implementation](test_oracle.py) compares 40 historical snapshots with a direct Python replay after every delivery has landed.
 
 For a larger deployment I would keep raw batches in immutable storage, track a separate checkpoint per feed and recompute only affected accounts. Here the entire batch fits in memory and a report reads its full history. A batch describes evidence received by this store. It cannot prove both sources were caught up at the same instant.
