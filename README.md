@@ -1,6 +1,14 @@
 # Data engineering and analytics projects
 
-Two payment examples explore different ways a system can miss an exception. The first tracks activity over time. The second reconciles individual payments even when the totals match. Both use synthetic data and include local tests.
+Three investigations into financial data. Each starts with a specific question, includes synthetic records and runs locally. The easiest place to start is the credit replay. It needs only Python and SQLite.
+
+## [Credit limit history across SQL Server and MongoDB](./credit-replay)
+
+**How did a BRL 780 authorization move from within its limit to BRL 80 over?** Reconstruct what the team knew at close, apply a backdated correction and replay stale events. The original report stays available for review.
+
+[![One authorization, two versions of a credit limit](./credit-replay/restatement.svg)](./credit-replay)
+
+[Run the case](./credit-replay/README.md) · [Time-aware SQL join](./credit-replay/audit.sql) · [Capture examples](./credit-replay/sources) · [Independent replay test](./credit-replay/test_oracle.py)
 
 ## [Payment fraud detection with PySpark and Kafka](./payment-fraud-streaming)
 
@@ -16,5 +24,6 @@ Two payment examples explore different ways a system can miss an exception. The 
 
 ## More work
 
+- [Shared cluster costs](https://github.com/vinygontijo/arquitetura-medallion-databricks/tree/main/lakehouse-chargeback) · Allocate overlapping jobs, credits and idle time in PySpark and SQL.
 - [Azure Databricks lakehouse](https://github.com/vinygontijo/arquitetura-medallion-databricks) · PySpark, Delta Lake and Terraform for sales reporting.
 - [Diamond price prediction](./DESAFIO_DIAMENTE.ipynb) · A Jupyter notebook in Portuguese.

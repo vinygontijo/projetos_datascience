@@ -1,0 +1,7 @@
+{"source":"mongodb","event_id":"M01","account_id":"C-7","effective_at":"2026-02-02T09:00:00Z","revision":1,"limit_cents":100000}
+{"source":"mongodb","event_id":"M02","account_id":"C-7","effective_at":"2026-02-02T10:30:00Z","revision":1,"limit_cents":120000}
+{"source":"mongodb","event_id":"M03","account_id":"C-8","effective_at":"2026-02-02T12:00:00Z","revision":1,"limit_cents":50000}
+{"source":"sqlserver","lsn":"0000000000000000000a","seq":"00000000000000000001","op":"upsert","authorization_id":"A-101","account_id":"C-7","decided_at":"2026-02-02T10:00:00Z","amount_cents":78000}
+{"source":"sqlserver","lsn":"0000000000000000000a","seq":"00000000000000000002","op":"upsert","authorization_id":"A-102","account_id":"C-7","decided_at":"2026-02-02T10:30:00Z","amount_cents":110000}
+{"source":"sqlserver","lsn":"0000000000000000000a","seq":"00000000000000000003","op":"upsert","authorization_id":"A-103","account_id":"C-8","decided_at":"2026-02-02T10:01:00Z","amount_cents":25000}
+{"source":"sqlserver","lsn":"0000000000000000000a","seq":"00000000000000000004","op":"upsert","authorization_id":"A-104","account_id":"C-7","decided_at":"2026-02-02T10:15:00Z","amount_cents":9500}

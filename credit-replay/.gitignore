@@ -1,0 +1,7 @@
+__pycache__/
+*.db
+*.db-*
+*.sqlite*
+sources/*.ndjson
+sources/*.log
+*.env

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="428" viewBox="0 0 1120 428" role="img" aria-labelledby="title desc">
+<title id="title">One authorization, two views of the limit</title>
+<desc id="desc">A BRL 780 payment at 10:00 was within the original BRL 1,000 limit. A correction reduced that limit to BRL 700. The 10:30 limit is unaffected.</desc>
+<rect width="1120" height="428" rx="14" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="40" font-size="16" fill="#006f68" text-anchor="start" font-weight="700">A-101     /     ACCOUNT C-7     /     02 FEB 2026     /     UTC</text>
+<text x="39" y="83" font-size="32" fill="#112f48" text-anchor="start" font-weight="700">The amount stayed at BRL 780. The limit changed.</text>
+<line x1="40" x2="1080" y1="108" y2="108" stroke="#d1dde6" stroke-width="1"/>
+<line x1="763" x2="763" y1="136" y2="391" stroke="#d1dde6" stroke-width="1"/>
+<text x="97" y="332.5" font-size="19" fill="#446077" text-anchor="end" font-weight="400">700</text>
+<line x1="116" x2="718" y1="326.5" y2="326.5" stroke="#e1e9ed" stroke-width="1"/>
+<text x="97" y="238" font-size="19" fill="#446077" text-anchor="end" font-weight="400">1,000</text>
+<line x1="116" x2="718" y1="232" y2="232" stroke="#e1e9ed" stroke-width="1"/>
+<text x="97" y="175" font-size="19" fill="#446077" text-anchor="end" font-weight="400">1,200</text>
+<line x1="116" x2="718" y1="169" y2="169" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="116" x2="116" y1="140" y2="358" stroke="#e1e9ed" stroke-width="1.4"/>
+<text x="116" y="387" font-size="18" fill="#446077" text-anchor="middle" font-weight="400">09:00</text>
+<line x1="266" x2="266" y1="140" y2="358" stroke="#e1e9ed" stroke-width="1.4"/>
+<text x="266" y="387" font-size="18" fill="#446077" text-anchor="middle" font-weight="400">09:30</text>
+<line x1="416" x2="416" y1="140" y2="358" stroke="#446077" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="416" y="387" font-size="18" fill="#112f48" text-anchor="middle" font-weight="700">10:00</text>
+<line x1="566" x2="566" y1="140" y2="358" stroke="#e1e9ed" stroke-width="1.4"/>
+<text x="566" y="387" font-size="18" fill="#446077" text-anchor="middle" font-weight="400">10:30</text>
+<line x1="716" x2="716" y1="140" y2="358" stroke="#e1e9ed" stroke-width="1.4"/>
+<text x="716" y="387" font-size="18" fill="#446077" text-anchor="middle" font-weight="400">11:00</text>
+<text x="98" y="140" font-size="15" fill="#446077" text-anchor="end" font-weight="700">BRL</text>
+<line x1="116" x2="566" y1="232" y2="232" stroke="#235382" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="566" x2="566" y1="232" y2="169" stroke="#235382" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="116" x2="566" y1="326.5" y2="326.5" stroke="#006f68" stroke-width="5"/>
+<line x1="566" x2="566" y1="326.5" y2="169" stroke="#006f68" stroke-width="5"/>
+<line x1="566" x2="716" y1="169" y2="169" stroke="#006f68" stroke-width="5"/>
+<text x="130" y="220" font-size="18" fill="#235382" text-anchor="start" font-weight="700">Original limit</text>
+<text x="130" y="313.5" font-size="18" fill="#006f68" text-anchor="start" font-weight="700">Restated limit</text>
+<rect x="410" y="301.3" width="12" height="25.2" fill="#f2cbbc"/>
+<circle cx="416" cy="301.3" r="9" fill="#af462a" stroke="white" stroke-width="3"/>
+<text x="434" y="305.3" font-size="20" fill="#af462a" text-anchor="start" font-weight="700">780</text>
+<text x="800" y="159" font-size="16" fill="#235382" text-anchor="start" font-weight="700">AT CLOSE    /    M01</text>
+<text x="800" y="197" font-size="28" fill="#112f48" text-anchor="start" font-weight="700">BRL 220 below</text>
+<text x="800" y="224" font-size="18" fill="#446077" text-anchor="start" font-weight="400">the original limit</text>
+<line x1="800" x2="1078" y1="252" y2="252" stroke="#d1dde6" stroke-width="1"/>
+<text x="800" y="288" font-size="16" fill="#006f68" text-anchor="start" font-weight="700">CORRECTION    /    M04</text>
+<text x="800" y="326" font-size="28" fill="#af462a" text-anchor="start" font-weight="700">BRL 80 over</text>
+<text x="800" y="353" font-size="18" fill="#446077" text-anchor="start" font-weight="400">the corrected limit</text>
+</g>
+</svg>

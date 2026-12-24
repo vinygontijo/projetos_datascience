@@ -1,0 +1,4 @@
+{"source":"mongodb","event_id":"M06","account_id":"C-7","effective_at":"2026-02-02T09:00:00Z","revision":2,"limit_cents":90000}
+{"source":"sqlserver","lsn":"00000000000000000009","seq":"00000000000000000001","op":"upsert","authorization_id":"A-101","account_id":"C-7","decided_at":"2026-02-02T10:00:00Z","amount_cents":56000}
+{"source":"mongodb","event_id":"M04","account_id":"C-7","effective_at":"2026-02-02T09:00:00Z","revision":3,"limit_cents":70000}
+{"source":"sqlserver","lsn":"0000000000000000000a","seq":"00000000000000000004","op":"upsert","authorization_id":"A-104","account_id":"C-7","decided_at":"2026-02-02T10:15:00Z","amount_cents":9500}
